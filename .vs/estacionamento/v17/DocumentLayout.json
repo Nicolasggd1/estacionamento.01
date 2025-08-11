@@ -1,0 +1,351 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\veiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\veiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\veiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\vagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\vagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\cadastrcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\cadastrcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\cadastrarveiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\cadastrarveiculos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\tarifa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\tarifa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\veiculos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\veiculos.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\vagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\vagas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\dados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\cadastrcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\cadastrcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\conexaobd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\vagas.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\vagas.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\veiculos.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\veiculos.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\vagas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\vagas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|c:\\users\\aluno_manha\\documents\\estacionamento\\estacionamentoprojeto-main\\estacionamento\\cadastrcliente.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\cadastrcliente.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\selecionarcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{03E8AF45-DFBD-49ED-92BC-E4BAF4208076}|estacionamento\\estacionamento.csproj|solutionrelative:estacionamento\\selecionarcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "veiculos.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.cs",
+              "RelativeDocumentMoniker": "estacionamento\\veiculos.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.cs [Design]",
+              "RelativeToolTip": "estacionamento\\veiculos.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:27:04.515Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CadastrCLiente.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\CadastrCLiente.cs",
+              "RelativeDocumentMoniker": "estacionamento\\CadastrCLiente.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\CadastrCLiente.cs [Projeto]",
+              "RelativeToolTip": "estacionamento\\CadastrCLiente.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:03:40.457Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Form1.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Form1.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Form1.cs [Projeto]",
+              "RelativeToolTip": "estacionamento\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:52:23.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "cadastrarVeiculos.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\cadastrarVeiculos.cs",
+              "RelativeDocumentMoniker": "estacionamento\\cadastrarVeiculos.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\cadastrarVeiculos.cs",
+              "RelativeToolTip": "estacionamento\\cadastrarVeiculos.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwBAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T13:18:31.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Vagas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Vagas.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.cs [Projeto]",
+              "RelativeToolTip": "estacionamento\\Vagas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:57:10.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "veiculos.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.cs",
+              "RelativeDocumentMoniker": "estacionamento\\veiculos.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.cs",
+              "RelativeToolTip": "estacionamento\\veiculos.cs",
+              "ViewState": "AgIAAMAAAAAAAAAAAAAmwNUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:27:14.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\cliente.cs",
+              "RelativeDocumentMoniker": "estacionamento\\cliente.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\cliente.cs",
+              "RelativeToolTip": "estacionamento\\cliente.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwF8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:09:04.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Dados.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Dados.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Dados.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Dados.cs [Projeto]",
+              "RelativeToolTip": "estacionamento\\Dados.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T11:57:58.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "tarifa.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\tarifa.cs",
+              "RelativeDocumentMoniker": "estacionamento\\tarifa.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\tarifa.cs [Projeto]",
+              "RelativeToolTip": "estacionamento\\tarifa.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:07:46.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "veiculos.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.Designer.cs",
+              "RelativeDocumentMoniker": "estacionamento\\veiculos.Designer.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.Designer.cs",
+              "RelativeToolTip": "estacionamento\\veiculos.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:57:27.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Vagas.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Vagas.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.cs",
+              "RelativeToolTip": "estacionamento\\Vagas.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAgwJIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T11:57:36.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Dados.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Dados.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Dados.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Dados.cs",
+              "RelativeToolTip": "estacionamento\\Dados.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAjwCYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T12:00:46.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Form1.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Form1.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Form1.cs",
+              "RelativeToolTip": "estacionamento\\Form1.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAIwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T13:03:40.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Program.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Program.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Program.cs",
+              "RelativeToolTip": "estacionamento\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:43:20.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CadastrCLiente.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\CadastrCLiente.cs",
+              "RelativeDocumentMoniker": "estacionamento\\CadastrCLiente.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\CadastrCLiente.cs",
+              "RelativeToolTip": "estacionamento\\CadastrCLiente.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwEYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:03:44.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "conexaoBD.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\conexaoBD.cs",
+              "RelativeDocumentMoniker": "estacionamento\\conexaoBD.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\conexaoBD.cs",
+              "RelativeToolTip": "estacionamento\\conexaoBD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:43:28.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Vagas.resx",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.resx",
+              "RelativeDocumentMoniker": "estacionamento\\Vagas.resx",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.resx",
+              "RelativeToolTip": "estacionamento\\Vagas.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-06T11:57:34.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "veiculos.resx",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.resx",
+              "RelativeDocumentMoniker": "estacionamento\\veiculos.resx",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\veiculos.resx",
+              "RelativeToolTip": "estacionamento\\veiculos.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-08-06T11:57:30.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Vagas.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.Designer.cs",
+              "RelativeDocumentMoniker": "estacionamento\\Vagas.Designer.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\Vagas.Designer.cs",
+              "RelativeToolTip": "estacionamento\\Vagas.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:57:35.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CadastrCLiente.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\CadastrCLiente.Designer.cs",
+              "RelativeDocumentMoniker": "estacionamento\\CadastrCLiente.Designer.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\CadastrCLiente.Designer.cs",
+              "RelativeToolTip": "estacionamento\\CadastrCLiente.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-05T12:23:49.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "selecionarcs.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\selecionarcs.cs",
+              "RelativeDocumentMoniker": "estacionamento\\selecionarcs.cs",
+              "ToolTip": "C:\\Users\\Aluno_Manha\\Documents\\Estacionamento\\EstacionamentoProjeto-main\\estacionamento\\selecionarcs.cs [Projeto]",
+              "RelativeToolTip": "estacionamento\\selecionarcs.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T11:43:25.165Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
